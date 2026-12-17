@@ -1,11 +1,14 @@
 {
-  "name": "deml-executive-channel-backend",
+  "name": "deml-student-body-nsu",
   "version": "1.0.0",
-  "description": "Backend API + Socket.IO server for the DEML Executive Channel frontend",
+  "description": "DEML Student Body — NSU private executive channel (REST API + Socket.IO)",
   "main": "server.js",
-  "type": "commonjs",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
@@ -13,7 +16,6 @@
     "express": "^4.19.2",
     "jsonwebtoken": "^9.0.2",
     "socket.io": "^4.7.5",
-    "socket.io-client": "^4.8.3",
     "uuid": "^9.0.1"
   }
 }
